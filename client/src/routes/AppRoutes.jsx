@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import HomePage from '../pages/customer/HomePage';
 import AllMedicinesPage from '../pages/products/AllMedicinesPage';
 import CategoriesPage from '../pages/products/CategoriesPage';
@@ -75,6 +75,34 @@ export default function AppRoutes() {
       <Route path="/account" element={<MyAccountPage />} />
       <Route path="/orders" element={<MyOrdersPage />} />
       <Route path="/faq" element={<FaqPage />} />
+
+      {/* Common URL aliases for PRD page names */}
+      <Route path="/home" element={<Navigate to="/" replace />} />
+      <Route path="/index.html" element={<Navigate to="/" replace />} />
+      <Route path="/all-medicines" element={<Navigate to="/products" replace />} />
+      <Route path="/medicines" element={<Navigate to="/products" replace />} />
+      <Route path="/product-details" element={<Navigate to="/products" replace />} />
+      <Route path="/search-results" element={<Navigate to="/search" replace />} />
+      <Route path="/shopping-cart" element={<Navigate to="/cart" replace />} />
+      <Route path="/order-request" element={<Navigate to="/checkout" replace />} />
+      <Route path="/upload-prescription" element={<Navigate to="/prescription" replace />} />
+      <Route path="/prescriptions" element={<Navigate to="/prescription" replace />} />
+      <Route path="/prescription-submission" element={<Navigate to="/prescription" replace />} />
+      <Route path="/about-us" element={<Navigate to="/about" replace />} />
+      <Route path="/our-services" element={<Navigate to="/services" replace />} />
+      <Route path="/our-gallery" element={<Navigate to="/gallery" replace />} />
+      <Route path="/contact-us" element={<Navigate to="/contact" replace />} />
+      <Route path="/store-location" element={<Navigate to="/location" replace />} />
+      <Route path="/customer-login" element={<Navigate to="/login" replace />} />
+      <Route path="/signin" element={<Navigate to="/login" replace />} />
+      <Route path="/customer-registration" element={<Navigate to="/register" replace />} />
+      <Route path="/signup" element={<Navigate to="/register" replace />} />
+      <Route path="/my-account" element={<Navigate to="/account" replace />} />
+      <Route path="/profile" element={<Navigate to="/account" replace />} />
+      <Route path="/my-orders" element={<Navigate to="/orders" replace />} />
+      <Route path="/faqs" element={<Navigate to="/faq" replace />} />
+      <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />
+      <Route path="/terms" element={<Navigate to="/terms-and-conditions" replace />} />
       <Route
         path="/privacy-policy"
         element={
